@@ -1,0 +1,7 @@
+let a=parseInt(5)
+let b=parseInt(10)
+let c=parseInt(0)
+document.writeln(c=a+b+'<br>')
+document.writeln(a-b+'<br>')
+document.writeln(a*b+'<br>')
+document.writeln(a/b+'<br>')
